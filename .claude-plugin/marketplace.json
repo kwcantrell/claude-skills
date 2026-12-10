@@ -10,12 +10,12 @@
     {
       "name": "agent-design-kit",
       "description": "Design tools for LLM agents, harden agents against indirect prompt injection, and review agent designs (including Claude Code skill and subagent pipelines), each instruction traced to a cited claim.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "source": {
         "source": "url",
         "url": "https://github.com/kwcantrell/claude-skills.git",
-        "ref": "v0.1.1",
-        "sha": "fce0d9008092f01514d2cba59093591b3ecebeba"
+        "ref": "v0.1.2",
+        "sha": "acd7da6ccb5d881dac53e5b225c4a5476a59df9f"
       },
       "category": "development",
       "tags": [
