@@ -1,0 +1,30 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "kwcantrell"
+  },
+  "metadata": {
+    "description": "Claude Code skills and agents from a Study research wiki on building distributed applications with Claude. Every instruction traces to a cited claim (SOURCES.md in each release)."
+  },
+  "plugins": [
+    {
+      "name": "agent-design-kit",
+      "description": "Design tools for LLM agents, harden agents against indirect prompt injection, and review agent designs (including Claude Code skill and subagent pipelines), each instruction traced to a cited claim.",
+      "version": "0.1.2",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kwcantrell/claude-skills.git",
+        "ref": "v0.1.2",
+        "sha": "acd7da6ccb5d881dac53e5b225c4a5476a59df9f"
+      },
+      "category": "development",
+      "tags": [
+        "agents",
+        "mcp",
+        "tool-design",
+        "prompt-injection",
+        "multi-agent"
+      ]
+    }
+  ]
+}
