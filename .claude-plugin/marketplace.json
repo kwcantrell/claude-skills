@@ -10,12 +10,12 @@
     {
       "name": "agent-design-kit",
       "description": "Skills and an agent for building with Claude: tool design, indirect prompt-injection hardening, agent design review, API error handling and refusal fallback, stop_reason handling, prompt-cache audits, agent spend guardrails, first eval suites, and prompt audits on model change. Each instruction is traced to a cited claim.",
-      "version": "0.2.0",
+      "version": "0.2.2",
       "source": {
         "source": "url",
         "url": "https://github.com/kwcantrell/claude-skills.git",
-        "ref": "v0.2.0",
-        "sha": "34c04ef4d8b9d868f32d1fc7b35043a9ea74d21e"
+        "ref": "v0.2.2",
+        "sha": "a46b9437611b945af01056727a5c0417d9410e5c"
       },
       "category": "development",
       "tags": [
@@ -27,7 +27,11 @@
         "prompt-caching",
         "prompt-injection",
         "tool-design"
-      ]
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "kwcantrell"
+      }
     }
   ]
 }
