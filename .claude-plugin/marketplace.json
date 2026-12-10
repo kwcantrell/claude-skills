@@ -9,21 +9,24 @@
   "plugins": [
     {
       "name": "agent-design-kit",
-      "description": "Design tools for LLM agents, harden agents against indirect prompt injection, and review agent designs (including Claude Code skill and subagent pipelines), each instruction traced to a cited claim.",
-      "version": "0.1.2",
+      "description": "Skills and an agent for building with Claude: tool design, indirect prompt-injection hardening, agent design review, API error handling and refusal fallback, stop_reason handling, prompt-cache audits, agent spend guardrails, first eval suites, and prompt audits on model change. Each instruction is traced to a cited claim.",
+      "version": "0.2.0",
       "source": {
         "source": "url",
         "url": "https://github.com/kwcantrell/claude-skills.git",
-        "ref": "v0.1.2",
-        "sha": "acd7da6ccb5d881dac53e5b225c4a5476a59df9f"
+        "ref": "v0.2.0",
+        "sha": "34c04ef4d8b9d868f32d1fc7b35043a9ea74d21e"
       },
       "category": "development",
       "tags": [
         "agents",
+        "error-handling",
+        "evals",
         "mcp",
-        "tool-design",
+        "multi-agent",
+        "prompt-caching",
         "prompt-injection",
-        "multi-agent"
+        "tool-design"
       ]
     }
   ]
